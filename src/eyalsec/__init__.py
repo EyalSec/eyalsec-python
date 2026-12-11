@@ -118,7 +118,7 @@ dashboard: {QUICK_START}
   Client docs   {SDK_DOCS}
   API reference {API_DOCS}
   Pricing       {PRICING}
-  Book a demo   {CONTACT}
+  Contact       {CONTACT}
   Website       {HOMEPAGE}
 
 Questions: support@eyalsec.com"""

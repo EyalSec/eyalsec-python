@@ -39,7 +39,7 @@ export EYALSEC_API_KEY=es2_your_key
 python -m eyalsec --check    # calls the API once and prints the account it reached
 ```
 
-No account yet? [Book a live demo](https://eyalsec.com/contact) and we will set one up with you. Pricing is at [eyalsec.com/pricing](https://eyalsec.com/pricing).
+No account yet? Create your account at [eyalsec.com](https://eyalsec.com/register). Your first month is free, and you add machines with no card. Pricing is at [eyalsec.com/pricing](https://eyalsec.com/pricing).
 
 ## Examples
 

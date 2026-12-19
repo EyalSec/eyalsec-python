@@ -1,6 +1,6 @@
 site_name: eyalsec, the Python client for the EyalSec API
 site_url: https://eyalsec.readthedocs.io/
-site_description: Typed sync and async Python client for the EyalSec API.
+site_description: Typed sync and async Python client for the EyalSec API. Read es-python security events, triage findings and manage machines from your own code.
 repo_url: https://github.com/EyalSec/eyalsec-python
 repo_name: EyalSec/eyalsec-python
 edit_uri: edit/main/docs/
@@ -8,6 +8,7 @@ copyright: Copyright &copy; 2026 EyalSec. The client is MIT licensed.
 
 theme:
   name: material
+  custom_dir: overrides
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default

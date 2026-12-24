@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 (2026-12-24)
+
+- README and docs wording. No code changes.
+
 ## 1.1.3 (2026-12-11)
 
 - README and docs: create your account yourself at eyalsec.com; the first month is free. `about()` labels the contact link "Contact". No other code changes.
